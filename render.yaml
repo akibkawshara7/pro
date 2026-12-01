@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: megaplay-proxy
+    env: go
+    region: oregon
+    plan: free
+    buildCommand: go build -o proxy main.go
+    startCommand: ./proxy
+    envVars:
+      - key: PORT
+        value: 10000
